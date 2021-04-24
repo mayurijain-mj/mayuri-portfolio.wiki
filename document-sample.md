@@ -10,6 +10,3 @@ Use this for:
 * learn, see step by step solutions to your calculations and so on...
 
 ## key features:
-
-
- 

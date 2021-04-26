@@ -28,7 +28,7 @@ has the following-
 * have memory buttons
 
  #### 75 CALCULATOR & CONVERTERS
-Includes calculators for various sections - Algebra, Geometry, Unit Converters, finance 
+Includes calculators for various sections - Algebra, Geometry, Unit Converters, finance,  
 
 
 

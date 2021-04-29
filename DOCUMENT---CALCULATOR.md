@@ -5,7 +5,7 @@
 * [DESCRIPTION](#DESCRIPTION)
 * [FEATURES](#FEATURES)
 * [INSTALLATION](#INSTALLATION)
-* [LAUNCHING SCREEN](#LAUNCHING-SCREEN) 
+* [HOME SCREEN](#HOME-SCREEN) 
 * [HOW TO USE](#HOW-TO-USE)
 
 ### DESCRIPTION
@@ -84,3 +84,11 @@ Ohm's Law calculator- voltage, current, resistance and power.
 To install the ALL-IN-ONE-CALCULATOR App:
 
 Go to PLAY-STORE of your android mobile, search for all in one calculator, choose the MINDBOX-ALL-IN-ONE-CALCULATOR APP,CLICK INSTALL(as shown below):
+![installation](https://github.com/mayurijain-mj/mayuri-portfolio/blob/main/INSTALLATION%20GRID%202.jpg)
+
+
+### HOME SCREEN
+
+Once installed the App opens with the default home screen(as shown below):
+
+ 

@@ -90,5 +90,5 @@ Go to PLAY-STORE of your android mobile, search for all in one calculator, choos
 ### HOME SCREEN
 
 Once installed the App opens with the default home screen(as shown below):
-
+![home screen](https://github.com/mayurijain-mj/mayuri-portfolio/blob/main/launching%20screen%202.jpg)
  

@@ -1,16 +1,5 @@
 # ALL-IN-ONE CALCULATOR 
- _`FREE calculator and Unit-currency Converter for Android Mobiles`_
-
-**About the App** :
-
-If you are a teacher,student or any layman who struggles with math and conversions then, this is for you.
-
-Its helps you with:
-* simple and complex calculations
-* convert units or currencies
-* enjoy easier  homework or school assignments
-* learn, see step by step solutions to your calculations and so on...
-
+ _`FREE Calculator and Unit-Currency Converter for Android Mobiles`_
 
 ## CONTENTS
 * [DESCRIPTION](#DESCRIPTION)
@@ -20,8 +9,16 @@ Its helps you with:
 * [HOW TO USE](#HOW-TO-USE)
 
 ### DESCRIPTION
-The App helps with simple and complex calculations, have an easy to use main calculator as well as calculators for algebra, geometry, finance, health and miscellaneous segments.
-Also perform various unit conversions as well as currency conversions.
+If you are a teacher,student or any layman who struggles with math and conversions then, this App is for you.
+
+The App helps you with:
+* simple and complex calculations
+* convert units or currencies
+* enjoy easier  homework or school assignments
+* learn, see step by step solutions to your calculations and so on...
+
+App includes an easy to use main calculator as well as calculators for algebra, geometry, finance, health and miscellaneous segments.
+Also have converters to perform various unit conversions as well as currency conversions.
  
 ### FEATURES
 Following are the features that ALL-IN-ONE-CALCULATOR App provides:

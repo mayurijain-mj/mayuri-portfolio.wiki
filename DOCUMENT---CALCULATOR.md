@@ -78,3 +78,9 @@ Date calculator
 Time calculator
 Mileage calculator
 Ohm's Law calculator- voltage, current, resistance and power.
+
+### INSTALLATION
+ 
+To install the ALL-IN-ONE-CALCULATOR App:
+
+Go to PLAY-STORE of your android mobile, search for all in one calculator, choose the MINDBOX-ALL-IN-ONE-CALCULATOR APP,CLICK INSTALL(as shown below):

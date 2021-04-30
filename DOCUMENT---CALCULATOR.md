@@ -93,7 +93,7 @@ Go to PLAY-STORE , search for all in one calculator, choose the MINDBOX-ALL-IN-O
 ### HOME SCREEN
 
 Once installed the App opens with the default home screen(as shown below):
-![HOME SCREEN](https://github.com/mayurijain-mj/mayuri-portfolio/blob/main/HOME%20SCREEN.png)
+
 
 
 

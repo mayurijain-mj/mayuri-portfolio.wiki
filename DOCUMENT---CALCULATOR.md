@@ -22,8 +22,8 @@ Also have converters to perform various unit conversions as well as currency con
  
 ### FEATURES
 Following are the features that ALL-IN-ONE-CALCULATOR App provides:
-* [Main Calculator](#Main-Calculator)
-* [75 Calculator & Converters](#75-Calculators-&-Converters)
+* [MAIN CALCULATOR](#MAIN-CALCULATOR)
+* [75 CALCULATOR & CONVERTERS](#75-CALCULATORS-&-CONVERTERS)
 
 #### MAIN CALCULATOR
 has the following-
@@ -41,7 +41,7 @@ has the following-
 * Includes calculators for various segments - Algebra, Geometry, Unit Converters, Finance, Health and Miscellaneous.
 Every segments has its own features:
 
-**Algebra** - 
+**ALGEBRA** - 
 
 Includes calculators for
 * Percent 
@@ -55,23 +55,23 @@ Includes calculators for
 * Prime Checker
 * Number Generator
 
-**Geometry** 
+**GEOMETERY** 
 
 * Includes calculators for Shapes and Bodies. 
 * Under Shapes - calculate Area and Perimeter of different shapes like Triangle, Square, Rectangle, Trapezoid, Rhombus, Pentagon, Hexagon, Circle, Circle Arc, Ellipse.
 * Under Bodies- calculate Area, Perimeter and Volume of Cube, Prism, Pyramid, Pyramid Frustum, Cone, Cylinder, and so on..
 
-**Unit Converters**
+**UNIT CONVERTERS**
 
 Includes converters for- Acceleration, Angle, Length, Energy, Force, Torque, Area, Volume, Volumetric Flow, Weight, Temperature, Pressure, Power, Speed,
 Mileage, Time, Digital storage, Data Transfer, Numeric, Roman numerals, Shoe size and so on...
 
-**Finance**
+**FINANCE**
 
 Includes currency converter, unit-price calculator, Sales Tax calculator, Tip Calculator, Loan calculator, Simple/Compound Interest calculator
 
 
-**Miscellaneous** 
+**MISCELLANEOUS** 
 
 Includes-
 Age calculator

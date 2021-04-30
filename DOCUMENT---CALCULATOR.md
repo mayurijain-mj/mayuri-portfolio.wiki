@@ -70,6 +70,7 @@ Mileage, Time, Digital storage, Data Transfer, Numeric, Roman numerals, Shoe siz
 
 Includes currency converter, unit-price calculator, Sales Tax calculator, Tip Calculator, Loan calculator, Simple/Compound Interest calculator
 
+
 **Miscellaneous** 
 
 Includes-
@@ -79,16 +80,23 @@ Time calculator
 Mileage calculator
 Ohm's Law calculator- voltage, current, resistance and power.
 
+
 ### INSTALLATION
  
 To install the ALL-IN-ONE-CALCULATOR App:
 
 Go to PLAY-STORE of your android mobile, search for all in one calculator, choose the MINDBOX-ALL-IN-ONE-CALCULATOR APP,CLICK INSTALL(as shown below):
 
+![installation ](https://github.com/mayurijain-mj/mayuri-portfolio/blob/main/INSTALLATION%20GRID%202.jpg)
 
 
 ### HOME SCREEN
 
 Once installed the App opens with the default home screen(as shown below):
 
-![HOME SCREEN](https://github.com/mayurijain-mj/mayuri-portfolio/blob/main/home%20screen.jpg) 
+
+
+
+
+### HOW TO USE
+

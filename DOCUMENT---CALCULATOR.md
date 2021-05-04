@@ -9,8 +9,6 @@
 * [HOW TO USE](#HOW-TO-USE)
 
 ### DESCRIPTION
-If you are a teacher,student or any layman who struggles with math and conversions then, this App is for you.
-
 The App helps you with:
 * simple and complex calculations
 * convert units or currencies
@@ -24,7 +22,7 @@ Also have converters to perform various unit conversions as well as currency con
 Following are the features that ALL-IN-ONE-CALCULATOR App provides:
 * [MAIN CALCULATOR](#MAIN-CALCULATOR)
 * [75 CALCULATOR & CONVERTERS](#75-CALCULATORS-&-CONVERTERS)
-
+* App can be used in night mode and can also be used with different styles and themes
 #### MAIN CALCULATOR
 has the following-
 * Simple and scientific layout
@@ -99,4 +97,3 @@ Once installed the App opens with the default home screen(as shown below):
 
 
 ### HOW TO USE
-
